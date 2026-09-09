@@ -2,7 +2,7 @@
 
 
 
-- 🔭 I’m currently working on a Cybersecurity degree.  Once complete, I am hoping to transition into a SOC as a tier 1 analyst.
+- 🔭 Beginning my career as a cybersecurity professional.  I am seeking a position as a security operations center analyst with hopes of progressing to pentesting.
 
   ## Skills
   
